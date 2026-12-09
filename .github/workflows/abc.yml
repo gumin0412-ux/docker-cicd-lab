@@ -1,0 +1,23 @@
+name: ABC GitHub Actions Test
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  abc-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: ABC Test
+        run: |
+          echo "ABC GitHub Actions Test"
+          hostname
+          uname -a
+          date
+          docker version
